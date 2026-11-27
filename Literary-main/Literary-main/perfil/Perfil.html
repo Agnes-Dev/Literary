@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil | Literary</title>
+    <link rel="stylesheet" href="perfil.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="theme-dark"> 
+    
+    <nav class="navbar">
+        <div class="logo">Literary</div>
+        <ul class="nav-links">
+            <li><a href="../home/home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li class="active"><a href="perfil.html"><i class="fas fa-user"></i> Perfil</a></li>
+            <li><a href="../chat/chat.html"><i class="fas fa-comments"></i> Chat</a></li>
+            <li><a href="../obras/obras.html"><i class="fas fa-book"></i> Minhas Obras</a></li>
+            <li><a href="../biblioteca/Biblioteca.html"><i class="fas fa-book-open"></i> Biblioteca</a></li>
+            <li><a href="../notificacoes/notificacoes.html"><i class="fas fa-bell"></i> Notificações</a></li>
+            <li><a href="../contato/contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+            <li><a href="../politica/politica.html"><i class="fas fa-info-circle"></i> Política</a></li>
+            <li><a href="../configuracoes/configuracoes.html"><i class="fas fa-cog"></i> Configurações</a></li>
+        </ul>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Pesquisar livros, autores..." />
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </nav>
+
+   <main class="wrapper">
+    <div class="profile-container">
+        <header class="profile-header">
+            <div class="avatar-box">
+                <img id="profile-avatar-display" src="/caminho/para/avatar_padrao.png" alt="Foto de Perfil" class="profile-avatar-img">
+            </div>
+
+            <div class="profile-info">
+                <h1 id="user-display-name" class="profile-name">Nome do Usuário</h1>
+                <p id="user-username" class="profile-username">@usuario_literary</p>
+                
+                <div class="profile-stats">
+                    <div class="stat-item"><strong>12</strong><span>Obras</span></div>
+                    <div class="stat-item"><strong>1.2k</strong><span>Seguidores</span></div>
+                    <div class="stat-item"><strong>450</strong><span>Lendo</span></div>
+                </div>
+
+                <div class="profile-actions">
+                    <a href="../configuracoes/configuracoes.html" class="btn-edit-profile">
+                        <i class="fas fa-edit"></i> Editar Perfil
+                    </a>
+                    <button class="btn-share"><i class="fas fa-share-alt"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <section class="profile-bio-section">
+            <h2 class="section-title"><i class="fas fa-feather-alt"></i> Sobre o Autor</h2>
+            <p id="user-bio" class="profile-description">
+                Escrevendo mundos, um capítulo por vez. Amante de café e fantasia épica.
+            </p>
+        </section>
+        
+        <hr class="divider">
+
+        <section class="profile-content-tabs">
+            <div class="tabs-header">
+                <h2 class="section-title"><i class="fas fa-book-open"></i> Minhas Obras</h2>
+                <button class="btn-add-work"><i class="fas fa-plus"></i> Nova Obra</button>
+            </div>
+            
+            <div class="works-grid">
+                <div class="book-card">
+                    <div class="book-cover-placeholder">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="book-card-info">
+                        <h3>O Vale do Silêncio</h3>
+                        <p>Fantasia • 85%</p>
+                    </div>
+                </div>
+                <div class="book-card empty">
+                    <i class="fas fa-plus"></i>
+                    <p>Adicionar</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+    <footer>
+        <p>&copy; 2025 Literary. Todos os direitos reservados.</p>
+    </footer> 
+    
+    <!-- 1. Proteção de Rotas (Importante: '..' para sair da pasta 'perfil/') -->
+    <script type="module" src="../auth-guard.js"></script>
+    <!-- 2. Lógica do Perfil (Importante: './' pois está na mesma pasta) -->
+    <script type="module" src="perfil.js"></script> 
+</body>
+</html>
